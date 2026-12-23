@@ -181,7 +181,7 @@ Make sure MongoDB and Cloudinary environment variables are configured correctly 
 ### Profile Management
 ![Profile Management](screenshots/profile.png)
 
-**Live Demo:** Not deployed yet.
+**Live Demo:** https://chatly-rho-mocha.vercel.app
 
 **GitHub Repository:** https://github.com/surajj0021/Chatly
 ## 8. AI-Assisted Development Experience
@@ -211,7 +211,7 @@ The following workflows were manually tested:
 - Profile updates.
 - Message persistence after page refresh.
 
-These tests were performed manually during local development.
+These workflows were manually tested on the deployed application.
 
 ## 10. CodeZero Assessment Evidence
 
