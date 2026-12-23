@@ -97,8 +97,8 @@ Chatly/
 **Clone the repository**
 
 ```bash
-git clone https://github.com/surajj0021/Chatly-MERN.git
-cd Chatly-MERN
+git clone https://github.com/surajj0021/Chatly.git
+cd Chatly
 ```
 
 **Install backend dependencies**
@@ -183,7 +183,7 @@ Make sure MongoDB and Cloudinary environment variables are configured correctly 
 
 **Live Demo:** Not deployed yet.
 
-**GitHub Repository:** https://github.com/surajj0021/Chatly-MERN
+**GitHub Repository:** https://github.com/surajj0021/Chatly
 ## 8. AI-Assisted Development Experience
 
 AI tools were used during the assessment to understand the existing project, review implementation quality, analyze workflows and improve documentation planning.
