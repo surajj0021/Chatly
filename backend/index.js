@@ -15,7 +15,7 @@ const port = process.env.PORT || 5000
 app.use(cors({
     origin: [
         "http://localhost:5173",
-        "https://YOUR-FRONTEND-URL.vercel.app"
+        "https://chatly-rho-mocha.vercel.app"
     ],
     credentials: true
 }))

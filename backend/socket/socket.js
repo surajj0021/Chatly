@@ -9,7 +9,7 @@ const io = new Server(server, {
   cors: {
     origin: [
       "http://localhost:5173",
-      "https://YOUR-FRONTEND-URL.vercel.app"
+      "https://chatly-rho-mocha.vercel.app"
     ],
     credentials: true
   }
